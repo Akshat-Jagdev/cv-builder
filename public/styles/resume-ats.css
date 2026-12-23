@@ -1,0 +1,102 @@
+/* ATS-friendly Resume Styles */
+.resume-container {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background: white;
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #444;
+    padding-bottom: 10px;
+}
+
+.resume-name {
+    font-size: 24pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.resume-contact {
+    font-size: 10pt;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.resume-section {
+    margin-top: 20px;
+}
+
+.resume-section-title {
+    font-size: 14pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.resume-item {
+    margin-bottom: 15px;
+}
+
+.resume-item-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 11pt;
+}
+
+.resume-item-subheader {
+    display: flex;
+    justify-content: space-between;
+    font-style: italic;
+    font-size: 10pt;
+    margin-bottom: 5px;
+}
+
+.resume-bullets {
+    margin-left: 20px;
+    list-style-type: disc;
+    font-size: 10pt;
+}
+
+.resume-bullets li {
+    margin-bottom: 3px;
+}
+
+.uae-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    font-size: 10pt;
+}
+
+.uae-detail-item {
+    display: flex;
+}
+
+.uae-detail-label {
+    font-weight: bold;
+    width: 120px;
+}
+
+.photo-placeholder {
+    width: 120px;
+    height: 150px;
+    border: 1px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 9pt;
+    color: #999;
+    float: right;
+    margin-left: 20px;
+}
